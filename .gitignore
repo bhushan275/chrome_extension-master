@@ -1,0 +1,17 @@
+# macOS system files
+**/.DS_Store
+
+# Log files
+*.log
+
+# Build output 
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+learnings.txt
+
+popup_initial_with_comments.js

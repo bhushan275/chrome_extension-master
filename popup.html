@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Clipboard</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="header">
+        <h1>� Text Clipboard</h1>
+        <button id="clearBtn" class="clear-btn" title="Clear all text">Clear</button>
+    </div>
+    
+    <div id="textList" class="text-list">
+        <!-- Extracted text will be dynamically loaded here -->
+    </div>
+    
+    <div id="emptyState" class="empty-state">
+        <div class="empty-icon">�</div>
+        <h3>No text extracted yet</h3>
+        <p>Use the OCR button on any webpage to extract text from images and screenshots!</p>
+    </div>
+
+    <script src="vendor/tesseract.min.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>
